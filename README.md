@@ -20,6 +20,8 @@
 
 <a href="https://github.com/guptakaran20/ImportlyAI"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/repo-importlyai-dark.svg"><img src="cards/repo-importlyai-light.svg" alt="ImportlyAI: AI-powered CSV import" width="49%"></picture></a> <a href="https://github.com/guptakaran20/Sponsorship"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/repo-sponsorgrid-dark.svg"><img src="cards/repo-sponsorgrid-light.svg" alt="SponsorGrid: sponsorship SaaS" width="49%"></picture></a>
 
+<a href="https://github.com/guptakaran20/LLM-Reserve"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/repo-llmreserve-dark.svg"><img src="cards/repo-llmreserve-light.svg" alt="llm-reserve: learned token budgets for LLM gateways" width="49%"></picture></a>
+
 </div>
 
 <sub>Live: <a href="https://goeventflow.vercel.app">EventFlow</a> · <a href="https://codearenabattle.vercel.app">CodeArena</a> · <a href="https://importlyai.vercel.app">ImportlyAI</a> · <a href="https://trysponsorgrid.vercel.app">SponsorGrid</a></sub>
@@ -97,12 +99,12 @@ The AMS web platform as a native mobile app, live on Google Play: kept in sync w
 
 ## Open source
 
-**3 merged PRs each** to [c2siorg/imagelab](https://github.com/c2siorg/imagelab) and [stdlib-js](https://github.com/stdlib-js/stdlib) (EXIF orientation and 16-bit → 8-bit decoding fixes; refactors), plus a GSSoC'26 advanced PR.
-
 
 | Repository | Pull Requests | What I contributed |
 |---|---|---|
 | [**AarogyaClubNITJ/aarogya**](https://github.com/AarogyaClubNITJ/aarogya/pulls?q=is%3Apr+author%3Aguptakaran20) | **9 merged** · Aug 2026 | [#1](https://github.com/AarogyaClubNITJ/aarogya/pull/1) Real-time orientation quiz module — WebSocket-driven display screen with a QR code that rotates every 2s, token pool, live top-10 leaderboard, anti-cheat tab-switch detection, JWT admin login<br>[#2](https://github.com/AarogyaClubNITJ/aarogya/pull/2) Explicit CORS allowlist for Express + Socket.IO and IP rate limiting behind Render's proxy<br>[#15](https://github.com/AarogyaClubNITJ/aarogya/pull/15) 3-lifeline quiz system, with a submit lock that fixes a double-click race condition<br>#3, #12, #13, #16, #17, #18 — API config, UI & question bank, CORS fix, token TTL, leaderboard sound, phone field |
+| [**c2siorg/imagelab**](https://github.com/c2siorg/imagelab/pulls?q=is%3Apr+author%3Aguptakaran20) | **3 merged** · Nov 2026 | [#506](https://github.com/c2siorg/imagelab/pull/506) Apply EXIF orientation when decoding uploaded images<br>[#526](https://github.com/c2siorg/imagelab/pull/526) Scale 16-bit images to 8-bit when decoding uploads<br>[#527](https://github.com/c2siorg/imagelab/pull/527) Apply EXIF orientation in exported scripts |
+| [**stdlib-js/stdlib**](https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Aguptakaran20) | **3 merged** · Nov 2026 | [#16607](https://github.com/stdlib-js/stdlib/pull/16607), [#16619](https://github.com/stdlib-js/stdlib/pull/16619), [#16623](https://github.com/stdlib-js/stdlib/pull/16623) Refactor the Rayleigh distribution `mean`, `median` and `mode` to use `constants/float64/nan` |
 | [**Abhishek-Verma0/Employee-Leave-Management-System**](https://github.com/Abhishek-Verma0/Employee-Leave-Management-System/pull/65) | **1 merged** · GSSoC'26 `level:advanced` | [#65](https://github.com/Abhishek-Verma0/Employee-Leave-Management-System/pull/65) Hardened auth validation (email normalization), ObjectId guards that return `400` instead of crashing with `500`, reimbursement amount validation, richer dashboard `populate`, and a standard `success` API contract |
 
 ## Research & systems

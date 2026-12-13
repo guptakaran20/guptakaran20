@@ -20,6 +20,11 @@
       "stars": 0,
       "forks": 2,
       "language": "TypeScript"
+    },
+    "LLM-Reserve": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python"
     }
   }
 }

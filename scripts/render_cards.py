@@ -43,7 +43,7 @@ TILES = [
 REPOS = [
     dict(key="eventflow", repo="EventFlow", name="EventFlow", kind="Workflow orchestration engine",
          lines=["DAG workflows on Redis Streams consumer groups:", "at-least-once delivery, XCLAIM recovery, a DLQ."],
-         tags=["FastAPI", "Redis Streams", "gRPC", "PostgreSQL"], meta="53 commits · Jul 2026"),
+         tags=["FastAPI", "Redis Streams", "gRPC", "PostgreSQL"], meta="54 commits · Nov 2026"),
     dict(key="codearena", repo="CodeBattle", name="CodeArena", kind="Real-time coding battles",
          lines=["Battle rooms, tournaments and leaderboards with", "Redis matchmaking and Piston code runs on EC2."],
          tags=["Next.js", "Socket.IO", "Redis", "AWS EC2"], meta="50 commits · Jun 2026"),
@@ -52,7 +52,10 @@ REPOS = [
          tags=["Next.js", "Gemini API", "PapaParse", "Express"], meta="15 commits · Jul 2026"),
     dict(key="sponsorgrid", repo="Sponsorship", name="SponsorGrid", kind="Sponsorship SaaS",
          lines=["Sponsors, deals and funding workflows with", "CSRF-safe cookie auth and Google OAuth."],
-         tags=["Next.js", "PostgreSQL", "Prisma", "Zod"], meta="41 commits · Mar 2026"),
+         tags=["Next.js", "PostgreSQL", "Prisma", "Zod"], meta="60 commits · Mar 2026"),
+    dict(key="llmreserve", repo="LLM-Reserve", name="llm-reserve", kind="Learned token budgets for LLM gateways",
+         lines=["Quantile ensemble bounds each request's output:", "20.4% fewer tokens reserved, 0.45 ms p99."],
+         tags=["PyTorch", "XGBoost", "ONNX", "Redis"], meta="33 commits · Nov 2026"),
 ]
 
 TERMINAL = [
