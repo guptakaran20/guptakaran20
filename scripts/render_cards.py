@@ -56,6 +56,9 @@ REPOS = [
     dict(key="llmreserve", repo="LLM-Reserve", name="llm-reserve", kind="Learned token budgets for LLM gateways",
          lines=["Quantile ensemble bounds each request's output:", "20.4% fewer tokens reserved, 0.45 ms p99."],
          tags=["PyTorch", "XGBoost", "ONNX", "Redis"], meta="33 commits · Nov 2026"),
+    dict(key="chunky", repo="Minimol-2026", owner="guptakaran0720", name="Chunky", kind="Self-healing P2P cloud storage",
+         lines=["Files kept as 3 copies on 3 laptops, repaired by", "peers; ETA-ranked hedged reads are 11.6x faster."],
+         tags=["FastAPI", "React", "Docker", "Python"], meta="Team of 4 · Nov 2026"),
 ]
 
 TERMINAL = [
@@ -120,7 +123,7 @@ def refresh_data() -> None:
     user = _request(f"https://api.github.com/users/{USER}")
     repos = {}
     for r in REPOS:
-        info = _request(f"https://api.github.com/repos/{USER}/{r['repo']}")
+        info = _request(f"https://api.github.com/repos/{r.get('owner', USER)}/{r['repo']}")
         repos[r["repo"]] = {"stars": info["stargazers_count"], "forks": info["forks_count"],
                             "language": info["language"]}
     (DATA / "repos.json").write_text(json.dumps(

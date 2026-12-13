@@ -20,11 +20,11 @@
 
 <a href="https://github.com/guptakaran20/ImportlyAI"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/repo-importlyai-dark.svg"><img src="cards/repo-importlyai-light.svg" alt="ImportlyAI: AI-powered CSV import" width="49%"></picture></a> <a href="https://github.com/guptakaran20/Sponsorship"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/repo-sponsorgrid-dark.svg"><img src="cards/repo-sponsorgrid-light.svg" alt="SponsorGrid: sponsorship SaaS" width="49%"></picture></a>
 
-<a href="https://github.com/guptakaran20/LLM-Reserve"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/repo-llmreserve-dark.svg"><img src="cards/repo-llmreserve-light.svg" alt="llm-reserve: learned token budgets for LLM gateways" width="49%"></picture></a>
+<a href="https://github.com/guptakaran20/LLM-Reserve"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/repo-llmreserve-dark.svg"><img src="cards/repo-llmreserve-light.svg" alt="llm-reserve: learned token budgets for LLM gateways" width="49%"></picture></a> <a href="https://github.com/guptakaran0720/Minimol-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/repo-chunky-dark.svg"><img src="cards/repo-chunky-light.svg" alt="Chunky: self-healing peer-to-peer cloud storage" width="49%"></picture></a>
 
 </div>
 
-<sub>Live: <a href="https://goeventflow.vercel.app">EventFlow</a> · <a href="https://codearenabattle.vercel.app">CodeArena</a> · <a href="https://importlyai.vercel.app">ImportlyAI</a> · <a href="https://trysponsorgrid.vercel.app">SponsorGrid</a></sub>
+<sub>Live: <a href="https://goeventflow.vercel.app">EventFlow</a> · <a href="https://codearenabattle.vercel.app">CodeArena</a> · <a href="https://importlyai.vercel.app">ImportlyAI</a> · <a href="https://trysponsorgrid.vercel.app">SponsorGrid</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7523082004570234881/">Chunky demo</a></sub>
 
 ## Now — Full Stack Developer & App Lead, XCEED NIT Jalandhar
 
@@ -112,7 +112,7 @@ The AMS web platform as a native mobile app, live on Google Play: kept in sync w
 | Project | What it is | Stack |
 |---|---|---|
 | 🧮 [**llm-reserve**](https://github.com/guptakaran20/LLM-Reserve) | Learned token budgets for LLM gateways: a 95th-percentile bound on each request's output tokens (XGBoost + PyTorch MLP quantile ensemble, 140k completions from 13 models). Reserves **20.4% fewer tokens** than a per-model percentile at equal 95% coverage and admits **1.48×** the requests of max tokens; **0.45 ms p99** on ONNX Runtime with atomic Redis Lua reservations | `Python` `PyTorch` `XGBoost` `ONNX` `FastAPI` `Redis` |
-| 🗄️ **Chunky** · team of 4 | Self-healing peer-to-peer cloud storage. I owned routing, transfer and repair: weighted rendezvous placement, delta sync, leader-based self-repair, and ETA-ranked hedged reads (**11.6× faster** downloads than a random holder) | `Python` `FastAPI` `React` `Docker` |
+| 🗄️ [**Chunky**](https://github.com/guptakaran0720/Minimol-2026) · team of 4 | Self-healing peer-to-peer cloud storage. I owned routing, transfer and repair: weighted rendezvous placement, delta sync, leader-based self-repair, and ETA-ranked hedged reads (**11.6× faster** downloads than a random holder) | `Python` `FastAPI` `React` `Docker` |
 
 ## More projects
 
