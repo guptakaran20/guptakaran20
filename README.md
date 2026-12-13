@@ -26,11 +26,11 @@
 
 ## Now — Full Stack Developer & App Lead, XCEED NIT Jalandhar
 
-`233 PRs` `219 merged` `740+ commits` · App Lead *Aug 2026 – present* · intern *Jun – Jul 2026*
+`344 PRs` `328 merged` `860+ commits` · App Lead *Aug 2026 – present* · intern *Jun – Jul 2026*
 
 B.Tech Instrumentation & Control Engineering, NIT Jalandhar (2025 – 2029) · CGPA 8.49
 
-- **ILEED** (formerly iAMS) — face-recognition attendance for **1,000+ students** across **30+ cameras**: FAISS, RetinaFace + AdaFace on ONNX Runtime, live RTSP streams
+- **ILEED** (formerly iAMS) — face-recognition attendance for **1,000+ students** across **30+ cameras**: FAISS, RetinaFace + AdaFace + CAFace on ONNX Runtime, live RTSP streams
 - **XCEED Learning App** — live on **Google Play** and the **App Store**; delta OTA updates (a 3-file release: **21.6 MB → 0.41 MB**), push, SOS alerts, 100+ automated web → app syncs
 - **Performance** — fixed the bottlenecks behind **11.9s** responses and an **11.3%** timeout rate, an unbounded stream memory leak (heap at 91%), and cut ERP list loads **2.0s → 915ms**
 - **Reliability** — IPC-routed worker pool (killing one drops **0 of 60** requests), one-click deploys with automatic rollback, GPU inventory dashboard
@@ -42,7 +42,7 @@ B.Tech Instrumentation & Control Engineering, NIT Jalandhar (2025 – 2029) · C
 
 AI attendance platform for **1,000+ students** across **30+ cameras**
 
-`219 PRs` `205 merged` `Jun – Oct 2026`
+`Jun 2026 – present`
 
 `Node.js` `Express` `React` `Python` `MongoDB` `FAISS` `ONNX Runtime` `FFmpeg` `FCM` `PM2` `Claude API` `Gemini API`
 
@@ -78,7 +78,7 @@ AI attendance platform for **1,000+ students** across **30+ cameras**
 
 The AMS web platform as a native mobile app, live on Google Play: kept in sync with the web codebase and updated over the air.
 
-`14 PRs` `420 commits` `Aug – Oct 2026`
+`Aug 2026 – present`
 
 `React` `Vite` `Capacitor` `Capgo Updater` `FCM` `TanStack Query` `GitHub Actions`
 
@@ -97,10 +97,20 @@ The AMS web platform as a native mobile app, live on Google Play: kept in sync w
 
 ## Open source
 
+**3 merged PRs each** to [c2siorg/imagelab](https://github.com/c2siorg/imagelab) and [stdlib-js](https://github.com/stdlib-js/stdlib) (EXIF orientation and 16-bit → 8-bit decoding fixes; refactors), plus a GSSoC'26 advanced PR.
+
+
 | Repository | Pull Requests | What I contributed |
 |---|---|---|
 | [**AarogyaClubNITJ/aarogya**](https://github.com/AarogyaClubNITJ/aarogya/pulls?q=is%3Apr+author%3Aguptakaran20) | **9 merged** · Aug 2026 | [#1](https://github.com/AarogyaClubNITJ/aarogya/pull/1) Real-time orientation quiz module — WebSocket-driven display screen with a QR code that rotates every 2s, token pool, live top-10 leaderboard, anti-cheat tab-switch detection, JWT admin login<br>[#2](https://github.com/AarogyaClubNITJ/aarogya/pull/2) Explicit CORS allowlist for Express + Socket.IO and IP rate limiting behind Render's proxy<br>[#15](https://github.com/AarogyaClubNITJ/aarogya/pull/15) 3-lifeline quiz system, with a submit lock that fixes a double-click race condition<br>#3, #12, #13, #16, #17, #18 — API config, UI & question bank, CORS fix, token TTL, leaderboard sound, phone field |
 | [**Abhishek-Verma0/Employee-Leave-Management-System**](https://github.com/Abhishek-Verma0/Employee-Leave-Management-System/pull/65) | **1 merged** · GSSoC'26 `level:advanced` | [#65](https://github.com/Abhishek-Verma0/Employee-Leave-Management-System/pull/65) Hardened auth validation (email normalization), ObjectId guards that return `400` instead of crashing with `500`, reimbursement amount validation, richer dashboard `populate`, and a standard `success` API contract |
+
+## Research & systems
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🧮 [**llm-reserve**](https://github.com/guptakaran20/LLM-Reserve) | Learned token budgets for LLM gateways: a 95th-percentile bound on each request's output tokens (XGBoost + PyTorch MLP quantile ensemble, 140k completions from 13 models). Reserves **20.4% fewer tokens** than a per-model percentile at equal 95% coverage and admits **1.48×** the requests of max tokens; **0.45 ms p99** on ONNX Runtime with atomic Redis Lua reservations | `Python` `PyTorch` `XGBoost` `ONNX` `FastAPI` `Redis` |
+| 🗄️ **Chunky** · team of 4 | Self-healing peer-to-peer cloud storage. I owned routing, transfer and repair: weighted rendezvous placement, delta sync, leader-based self-repair, and ETA-ranked hedged reads (**11.6× faster** downloads than a random holder) | `Python` `FastAPI` `React` `Docker` |
 
 ## More projects
 
@@ -113,6 +123,8 @@ The AMS web platform as a native mobile app, live on Google Play: kept in sync w
 ## Stack
 
 <img src="https://skillicons.dev/icons?i=python,ts,cpp,react,nextjs,tailwind,nodejs,express,fastapi,postgres,mongodb,redis,docker,aws,nginx,githubactions,firebase&perline=17"/>
+
+<sub>LeetCode Knight: **1870** rating (top 5.7%), **680+** solved (100+ Hard) · 2,730+ contributions in the past year, 154-day streak</sub>
 
 <sub>Also: Socket.IO · gRPC · Redis Streams · FAISS · ONNX Runtime · FFmpeg · Prisma · SQLAlchemy · Capacitor · Prometheus · Grafana · Gemini & Claude APIs</sub>
 

@@ -34,9 +34,9 @@ STATIC = os.environ.get("STATIC") == "1"
 TILES = [
     dict(key="build", label="BUILD", accent="blue", number="repos", caption="public repositories",
          sub="EventFlow · CodeArena · ImportlyAI"),
-    dict(key="ship", label="SHIP", accent="red", number=219, caption="PRs merged at XCEED",
+    dict(key="ship", label="SHIP", accent="red", number=328, caption="PRs merged at XCEED",
          sub="AI attendance + XCEED Learning App"),
-    dict(key="solve", label="SOLVE", accent="yellow", number=639, caption="LeetCode problems",
+    dict(key="solve", label="SOLVE", accent="yellow", number=680, caption="LeetCode problems",
          sub="1870 rating · Knight · top 5.7%"),
 ]
 
@@ -59,7 +59,7 @@ TERMINAL = [
     ("cmd", "whoami"),
     ("out", "karan · B.Tech ICE, NIT Jalandhar '29"),
     ("cmd", "leetcode --rating"),
-    ("out", "1870 · Knight · top 5.7% · 639 solved"),
+    ("out", "1870 · Knight · top 5.7% · 680 solved"),
 ]
 
 LANG_COLORS = {"TypeScript": "#3178c6", "Python": "#3572A5", "JavaScript": "#f1e05a"}
